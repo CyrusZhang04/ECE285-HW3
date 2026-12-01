@@ -1,0 +1,17 @@
+{
+  "seed": 7,
+  "batch": 32,
+  "lr": 0.001,
+  "ema": 0.99,
+  "diffusion_steps": 64,
+  "epochs": 100,
+  "lr_milestones": [
+    40,
+    75
+  ],
+  "lr_gamma": 0.5,
+  "device": "mps",
+  "width": 64,
+  "torch": "2.9.1",
+  "parameters": 394452
+}
